@@ -1,0 +1,307 @@
+/**** Google Font **********/
+/* latin-ext */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Fp2ywxg089UriCZa4ET-DNl0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Fp2ywxg089UriCZa4Hz-D.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* latin-ext */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Hp2ywxg089UriCZ2IHSeH.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/**** Global Variables **********/
+$primary-font: "DM Sans", sans-serif;
+$primary-white: #FFF;
+$primary-color: #43c3D1;
+$primary-black: #061123;
+$secondary-color: #0284FF;
+$tertiary-color: #2F4858;
+
+body {
+  font-family: $primary-font;
+  font-size: 1em;
+  color: $primary-black;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 2em;
+}
+
+h3 {
+  font-size: 1.3em;
+}
+
+h4 {
+  font-size: 1em;
+}
+
+a {
+  text-decoration: none;
+  color: $primary-black;
+
+  &::hover {
+    color: $primary-color;
+  }
+}
+
+.primary-text {
+  color: $primary-color ;
+}
+
+.secondary-text {
+  color: $secondary-color ;
+}
+
+
+ul {
+  padding-left: 0;
+
+  li {
+    list-style: none;
+  }
+}
+
+.container {
+  max-width: 1540px;
+}
+
+.nav-tabs {
+  .nav-link {
+    color: $primary-black;
+  }
+}
+
+.btn {
+  &.btn-size {
+    background-color: rgba($primary-black, 0.03);
+    border-color: rgba($primary-black, 0.05);
+    padding: 7px 15px;
+
+    &.active {
+      border-color: rgba($primary-black, 0.20);
+      ;
+    }
+
+    &:hover {
+      border-color: rgba($primary-black, 0.20);
+      ;
+      color: $primary-black;
+    }
+  }
+
+  &.btn-primary {
+    background-color: $primary-color;
+    border-color: $primary-color;
+    padding: 7px 25px;
+
+    &:hover {
+      background-color: $primary-black;
+      border-color: $primary-black;
+      color: $primary-white;
+    }
+  }
+
+  &.btn-secondary {
+    background-color: $primary-black;
+    border-color: $primary-black;
+    color: $primary-white;
+    padding: 7px 25px;
+
+    &:hover {
+      background-color: $primary-color;
+      border-color: $primary-color;
+      color: $primary-white;
+    }
+  }
+}
+
+header {
+  .navbar-expand-lg {
+    .navbar-nav {
+      .nav-link {
+        padding: 10px 15px;
+        font-size: 1.2em;
+        font-weight: 500;
+        color: $primary-black;
+      }
+    }
+  }
+}
+
+.section-1 {
+  .swiper {
+    .swiper-wrapper {
+      .swiper-slide {
+        height: 650px;
+
+        .content {
+          width: 100%;
+          height: 100%;
+          background-repeat: no-repeat;
+          background-size: cover;
+        }
+      }
+    }
+  }
+}
+
+.product {
+  .card-img {
+    overflow: hidden;
+    border-radius: 2px;
+
+    img {
+      border-radius: 10px;
+      transition: all 0.3s ease-out;
+    }
+  }
+
+  &:hover {
+    img {
+      scale: 1.2;
+    }
+  }
+
+  .card-body {
+    padding: 0;
+
+    a {
+      font-size: 1.2em;
+
+      &:hover {
+        color: $primary-color;
+      }
+    }
+
+    .price {
+      font-size: 1.2em;
+      padding-bottom: 20px;
+
+      span {
+        color: rgba($primary-black, 0.5);
+      }
+    }
+  }
+}
+
+.product-detail {
+  .mySwiper {
+    .swiper-slide {
+      height: auto !important;
+    }
+  }
+
+  .price {
+    font-weight: bold;
+
+    span {
+      color: rgba($color: $primary-black, $alpha: 0.20);
+    }
+  }
+}
+
+footer {
+  background-color: $tertiary-color;
+
+  h2 {
+    font-size: 1.5em;
+  }
+
+  ul {
+    li {
+      a {
+        font-size: 1.2em;
+        color: $primary-white;
+      }
+    }
+  }
+
+  .spotlight {
+    border-top: 1px solid rgba($primary-black, 0.10);
+    border-top: 1px solid rgba($primary-white, 0.10);
+  }
+}
+
+.login {
+  width: 450px;
+}
+
+.cart-bucket {
+  position: relative;
+  span {
+    position: absolute;
+    background-color: #F97316;
+    color: #FFF;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    top: -5px;
+    right: -13px;
+    font-size: 12px;
+    text-align: center;
+  }
+}
+.sidebar {
+  ul {
+    li {
+      border-bottom: 1px solid rgba(6, 17, 35, 0.2);
+      margin-bottom: 2px;
+      a {
+        display: block;
+        padding: 10px;
+        color: $primary-black;
+        &:hover {
+          color: $primary-color;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 200px) and (max-width: 768px) {
+  section-1 {
+    .swiper {
+      .swiper-wrapper {
+        .swiper-slide {
+          height: 400px;
+        }
+      }
+    }
+  }
+}
